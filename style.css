@@ -7,32 +7,44 @@
 :root 
 {
   font-size: 16px;
+  font-family: "Open Sans", sans-serif;
+  line-height: 150%;
 }
 
 #page 
 {
-  width: 1200px;
+  width: 1000px;
   margin: 88px auto;
 }
 
 #divisor 
 {
-  display: block;
-  height: 40px;
+  /* display: block; */
+  /* height: 40px; */
+  margin: 40px 0px;
 
   border-bottom: 1px solid #D9D9D9;
 }
 
-img 
+img
 {
   display: block;
+
   margin: 40px auto 20px;
   width: 100%;
+
+  border-radius: 28px;
 }
 
 p 
 {
   text-align: justify;
+}
+
+#subtitle 
+{
+  text-align: center;
+  font-style: italic;
 }
 
 h1 
@@ -55,12 +67,17 @@ h4
   margin-bottom: 8px;
 
   text-transform: uppercase;
+  color: #E1624F;
+}
+
+h1, h2, h3, h4 
+{
+  font-weight: bold;
 }
 
 section
 {
-  border: 1px solid black;
-  margin: 64px 0px;
+  margin: 48px 0px;
 }
 
 #intro
@@ -69,7 +86,22 @@ section
   margin: 0;
 }
 
-img + #subtitle 
+#main-img
 {
-  margin-top: 10px;
+  margin-bottom: 24px;
+}
+
+header + p
+{
+  margin-top: 20px;
+}
+
+#destinys 
+{
+  margin: 64px 0px;
+}
+
+#coyoacan_district
+{
+  margin-bottom: 0px;
 }
