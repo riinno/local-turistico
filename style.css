@@ -1,0 +1,23 @@
+* 
+{
+  margin: 0;
+  padding: 0;
+}
+
+#page 
+{
+  width: 1200px;
+  margin: 100px auto;
+}
+
+img 
+{
+  display: block;
+  margin: 0px auto;
+  width: 100%;
+}
+
+p 
+{
+  text-align: center;
+}
